@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technological Events</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: linear-gradient(to bottom right, 
+  #47a7eb,  /* Lightest blue */
+  #4e96d1,
+  #2d98f0,
+  #4a9adb,
+  #1a8eec,
+  #057ee1,
+  #0d47a1   /* Deepest blue */
+);
+        }
+        .event-container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .event-card {
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            opacity: 0.7;
+
+        }
+        .event-card:hover {
+            transform: scale(1.05);
+            opacity: 0.7;
+        }
+        .india-event {
+            background-color: #fafafa;
+            border-left: 5px solid #1ab6d5;
+            opacity: 0.7;
+        }
+      
+        .highlight {
+            background-color: #f9fcfd;
+            font-weight: bold;
+            border-left: 7px solid #0bd7ed;
+            padding: 20px;
+            opacity: 0.7;
+        }
+        strong {
+            font-size: 1.6em;
+            color: #222;
+        }
+        em {
+            display: block;
+            margin-top: 5px;
+            color: #555;
+            font-size: 1.2em;
+        }
+        a{
+            text-decoration:none;
+            color:black;
+        }
+        .button {
+  border-radius: 4px;
+  color: white;
+  background-color: #0435e9;
+  text-align: center;
+  padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 25px;
+    cursor: pointer;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00AB';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-left: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+
+}
+#tickets {
+            padding: 30px;
+            background: white;
+            margin: 20px auto;
+            width: 80%;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+.india-event 
+{transform: translateY(20px);
+    animation: flowIn 0.6s ease-out forwards;}
+    .india-event:nth-child(1) { animation-delay: 0.2s; }
+    .india-event:nth-child(2) { animation-delay: 0.4s; }
+    .india-event:nth-child(3) { animation-delay: 0.6s; }
+    .india-event:nth-child(4) { animation-delay: 0.8s; }
+    .india-event:nth-child(5) { animation-delay: 1s; }
+    .india-event:nth-child(6) { animation-delay: 1.2s; }
+    .india-event:nth-child(7) { animation-delay: 1.4s; }
+    .india-event:nth-child(8) { animation-delay: 1.6s; }
+
+    @keyframes flowIn {
+      to {
+        transform: translateY(0);
+      }
+    }
+    </style>
+</head>
+<body>
+    <div class="event-container" style="background-image:url('techevent.jpg');">
+        <h2 style="color:white;">Upcoming Technological Events</h2>
+        
+        <a href="https://www.indiamobilecongress.com/" ><div class="event-card india-event">
+            <strong>India Mobile Congress</strong> - New Delhi, India<br>
+            Asia's largest digital technology forum showcasing 5G, AI, and IoT innovations.<br>
+            <em>Participation: Open to professionals, exhibitors, and enthusiasts.</em>
+        </div></a>
+        
+        <a href="https://www.bengalurutechsummit.com/"><div class="event-card india-event highlight">
+            <strong>Bangalore Tech Summit<p style="color:rgb(2, 20, 123)"> (#1 Best)</p></strong> - Bangalore, India<br>
+            Premier technology event focusing on IT, deep tech, and startups.<br>
+            <em>Participation: Business leaders, investors, and tech enthusiasts can participate.</em>
+        </div></a>
+        
+        <a href="https://www.smartcitiesindia.com/"><div class="event-card india-event">
+            <strong>Smart Cities India Expo</strong> - New Delhi, India<br>
+            An event focusing on AI, IoT, and urban smart solutions.<br>
+            <em>Participation: Open to government officials, businesses, and smart city developers.</em>
+        </div></a>
+        
+        <a href="https://www.nasscom.in/ntlf/"><div class="event-card india-event">
+            <strong>NASSCOM Technology & Leadership Forum</strong> - Mumbai, India<br>
+            A leading platform discussing innovations in digital transformation.<br>
+            <em>Participation: C-level executives, industry leaders, and startups.</em>
+        </div></a>
+        
+        <a href="https://techfest.org/"><div class="event-card india-event highlight">
+            <strong>Techfest IIT Bombay<p style="color:red"> (#2 Best)</p></strong> - Mumbai, India<br>
+            Asia’s largest student-run technology festival with competitions and exhibitions.<br>
+            <em>Participation: Open to students, researchers, and industry professionals.</em>
+        </div></a>
+        
+        <a href="https://www.ces.tech/"><div class="event-card india-event ">
+            <strong>CES (Consumer Electronics Show)</strong> - Las Vegas, USA<br>
+            World’s leading tech event showcasing futuristic consumer technologies.<br>
+            <em>Participation: Industry professionals, media, and business leaders.</em>
+        </div></a>
+        
+        <a href="https://websummit.com/"><div class="event-card india-event ">
+            <strong>Web Summit</strong> - Lisbon, Portugal<br>
+            A global tech conference featuring startups, AI, and cybersecurity.<br>
+            <em>Participation: Entrepreneurs, investors, and tech innovators.</em>
+        </div></a>
+        
+        
+        
+        <a href="https://developer.apple.com/wwdc24/"><div class="event-card india-event  highlight">
+            <strong>Apple WWDC<p style="color:rgb(27, 192, 32)"> (#3 Best)</p></strong> - California, USA<br>
+            Apple’s worldwide developer conference for new software and hardware updates.<br>
+            <em>Participation: Developers, tech professionals, and Apple enthusiasts.</em>
+        </div></a>
+        
+        <div class="event-card india-event ">
+            <h2>Get Your Seats</h2>
+            <p align="center">Limited seats available. Book your spot now for your preferred city!</p>
+            <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php"><button class="button">Register</button></a>
+        </div>
+        <a href="contactus.html" style="color:black;text-decoration: none;"><div class="event-card india-event ">
+            <h2>Contact Us</h2>
+            <p>Chief Executive of Technical Event Management: Shubham Joshi</p>
+            <p>Email: info@technicalevents.com</p>
+        </div></a>
+        <a href="MAIN PAGE.html"><button class="button" type="submit"><span> Return</span></button></a>
+    </div>
+   
+</body>
+</html>

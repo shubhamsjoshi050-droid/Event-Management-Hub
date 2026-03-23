@@ -1,0 +1,169 @@
+/* General Styling */
+body {
+    background: radial-gradient(circle at top, #1e3c72, #2a5298, #000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+/* Form Container */
+.form-container {
+    background: linear-gradient(135deg, #667dc8, #33cebc);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Input Fields */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+    padding: 12px;
+    display: block;
+    background-size: 16px;
+}
+
+label {
+    font-weight: 600;
+    color: black;
+    display: block;
+    margin-bottom: 5px;
+}
+/* General Styling for Select Dropdown */
+select {
+    width: 100%;
+    padding: 12px;
+    display: block;
+    border: 2px solid #6e8efb;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    font-family: "Poppins", sans-serif;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+select:hover,
+select:focus {
+    border-color: #5a7bef;
+    box-shadow: 0 0 8px rgba(110, 142, 251, 0.5);
+    outline: none;
+}
+
+/* Dropdown Options */
+option {
+    font-size: 16px;
+    background: white;
+    color: #333;
+}
+
+/* Hover & Focus Effect */
+select:hover,
+select:focus {
+    border-color: #5a7bef;
+    box-shadow: 0 0 8px rgba(110, 142, 251, 0.5);
+    outline: none;
+}
+
+/* Dropdown Options */
+option {
+    font-size: 16px;
+    background: white;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #6e8efb;
+    outline: none;
+    box-shadow: 0 0 8px rgba(110, 142, 251, 0.5);
+}
+
+/* Submit Button */
+button {
+    background: #6e8efb;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a7bef;
+}
+
+/* Floating Success Message */
+.success-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+/* Show message when targeting #success */
+:target {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Close Button */
+.close-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #ff4c4c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    background: #d93f3f;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

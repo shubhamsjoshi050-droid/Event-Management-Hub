@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Event</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #152e5c, #3f70c4, rgb(93, 158, 237));
+            color: #fff;
+        }
+        header {
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+        }
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .event {
+            background: white;
+            color: #333;
+            padding: 25px;
+            margin: 15px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease-in-out;
+            width: 45%;
+            min-width: 300px;
+        }
+        .event:hover {
+            transform: scale(1.05);
+        }
+        h2 {
+            color: #e63946;
+            font-size: 24px;
+        }
+        .details {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.5;
+        }
+        .button {
+  border-radius: 4px;
+  color: white;
+  background: linear-gradient(to right, #152e5c, #3f70c4, rgb(93, 158, 237));
+  text-align: center;
+  padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 25px;
+    cursor: pointer;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00AB';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-left: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+
+}
+.button:hover{
+    background: linear-gradient(to right, #0c2657, #1a5bcc, rgb(60, 142, 242));
+}
+.section {
+            padding: 30px;
+            background: white;
+            margin: 20px auto;
+            width: 60%;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+.section:hover{
+    transform: scale(1.05);
+}
+    </style>
+</head>
+<body>
+    <header>🏆 Cheer for Your Favorite Teams! 🏅</header>
+    <div class="container">
+        <div class="event">
+            <h2>⚽ Football Championship</h2>
+            <p class="details"><b>📍 Location:</b> Jawaharlal Nehru Stadium, Dehli, India</p>
+            <p class="details"><b>⏰ Timing:</b> 5:00 PM - 10:00 PM</p>
+            <p class="details"><b>🎤 Chief Guest:</b> Famous Footballer John Doe</p>
+            <p class="details"><b>🎟️ Entry Fee:</b> ₹500</p>
+            <p class="details"><b>🎭 Highlights:</b> Knockout Matches, Live Commentary, Fan Interaction</p>
+        </div>
+        <div class="event">
+            <h2>🏀 Basketball Tournament</h2>
+            <p class="details"><b>📍 Location:</b> Sri Kanteerava Indoor Stadium, Bengaluru, India</p>
+            <p class="details"><b>⏰ Timing:</b> 3:00 PM - 8:00 PM</p>
+            <p class="details"><b>🎤 Chief Guest:</b> NBA Star Michael Smith</p>
+            <p class="details"><b>🎟️ Entry Fee:</b> ₹400</p>
+            <p class="details"><b>🎭 Highlights:</b> Slam Dunk Contest, 3-Point Challenge, Live Music</p>
+        </div>
+        <div class="event">
+            <h2>🏏 Cricket League</h2>
+            <p class="details"><b>📍 Location:</b> Wankhede Stadium, Mumbai, India</p>
+            <p class="details"><b>⏰ Timing:</b> 2:00 PM - 11:00 PM</p>
+            <p class="details"><b>🎤 Chief Guest:</b> World Cup Winning Captain</p>
+            <p class="details"><b>🎟️ Entry Fee:</b> ₹600</p>
+            <p class="details"><b>🎭 Highlights:</b> T20 Matches, Cheerleaders, Fireworks Show</p>
+        </div>
+        <div class="event">
+            <h2>🏒 Hockey Championship</h2>
+            <p class="details"><b>📍 Location:</b> Mahindra Hockey Stadium, Mumbai, India</p>
+            <p class="details"><b>⏰ Timing:</b> 4:00 PM - 9:00 PM</p>
+            <p class="details"><b>🎤 Chief Guest:</b> Olympic Gold Medalist</p>
+            <p class="details"><b>🎟️ Entry Fee:</b> ₹450</p>
+            <p class="details"><b>🎭 Highlights:</b> Intense Matches, Penalty Shootout, Live Band Performance</p>
+        </div>
+        <div class="section">
+            <h2 align="Middle">Get Your Tickets</h2>
+            <p class="details"align="middle">Limited seats available!</p>
+            <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php"><button class="button" align="middle">Register</button></a>
+        </div>
+        <a href="contactus.html" style="color:black;text-decoration: none;" class="section" align="middle"><div >
+            <h2 >Contact Us</h2>
+            <p>Chief Executive of Sports Event Management: Riya Patel</p>
+            <p>Email: info@sportsevents.com</p>
+        </div></a>
+        <div class="section">
+            <a href="MAIN PAGE.html"><button class="button" type="submit"><span> Return</span></button></a>
+        </div>
+    </div>
+</body>
+</html>

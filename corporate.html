@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate Meetup</title>
+    <style>
+        body {
+            background: linear-gradient(to left, #4b6cb7, #182848);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            text-align: center;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            font-size: 36px;
+            font-weight: bold;
+            text-shadow: 3px 3px 10px rgba(255, 255, 255, 0.8);
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        .section {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+            font-size: 20px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .section:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            font-size: 18px;
+            text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.8);
+        }
+        .button {
+  border-radius: 4px;
+  color: white;
+  background-color: #0435e9;
+  text-align: center;
+  padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 25px;
+    cursor: pointer;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00AB';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-left: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+
+}
+    </style>
+</head>
+<body>
+    <header>Corporate Meetup - Expand Your Network</header>
+    
+    <div class="container">
+        <div class="section">
+            <h2>Welcome to the Corporate Meetup</h2>
+            <p>Network with top industry professionals and take your business to the next level.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Event Details</h2>
+            <ul>
+                <li><b>Date:</b> 25th July 2025</li>
+                <li><b>Time:</b> 10:00 AM - 5:00 PM</li>
+                <li><b>Venue:</b> Grand Business Hall, Andheri, Mumbai</li>
+                <li><b>Speakers:</b> Industry Leaders and CEOs</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Why Attend?</h2>
+            <ul>
+                <li>Exclusive networking opportunities</li>
+                <li>Keynote speeches from top executives</li>
+                <li>Workshops on business strategies</li>
+                <li>Investment and partnership possibilities</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Get Your Tickets</h2>
+            <p>Limited Entery available!</p>
+            <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php"><button class="button">Register</button></a>
+        </div>
+        <a href="contactus.html"style="color: white;text-decoration: none;"><div class="section">
+            <h2 >Contact Us</h2>
+            <p>Chief Executive of Corporate Event Management: Tirtha Shah</p>
+            <p>Email: info@corporate.com</p>
+        </div></a>
+        <div class="section">
+          <a href="MAIN PAGE.html"><button class="button" type="submit"><span> Return</span></button></a>
+        </div>
+    </div>
+    
+    <footer>
+        &copy; 2025 Corporate Meetup | All Rights Reserved
+    </footer>
+</body>
+</html>

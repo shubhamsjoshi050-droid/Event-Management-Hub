@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Owners - Event Hub</title>
+  <!-- Font: Poppins + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    /* General Styles */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .nav-left,.nav-center,.nav-right {
+      display: flex;
+      align-items: center;
+    }
+    .nav-left { flex: 1; justify-content: flex-start; }
+    .nav-center { flex: 2; justify-content: center; flex-wrap: wrap; }
+    .nav-right { flex: 1; justify-content: flex-end; }
+    .dropdown { position: relative; display: inline-block; }
+    .dropbtn {
+      background-color: #333; color: white;
+      padding: 10px 15px; font-size: 18px;
+      border: none; cursor: pointer;
+    }
+    .dropdown-content {
+      display: none; position: absolute; background-color: #444;
+      min-width: 180px; box-shadow: 0px 8px 16px rgba(0,0,0,0.2); z-index: 1;
+    }
+    .dropdown-content a {
+      color: white; padding: 12px 16px;
+      text-decoration: none; display: block; text-align: left;
+    }
+    .dropdown-content a:hover { background-color: #555; }
+    .dropdown:hover .dropdown-content { display: block; }
+    .dropdown:hover .dropbtn { background-color: #555; }
+    nav a {
+      color: white; text-decoration: none;
+      margin: 10px 15px; font-size: 18px; transition: 0.3s;
+    }
+    nav a:hover { color: #e5f107; }
+    .nav-button {
+      background-color: #1cafee; color: white;
+      padding: 10px 20px; border: none;
+      border-radius: 5px; text-decoration: none;
+      font-size: 16px; transition: background-color 0.3s ease;
+    }
+
+    h2 {
+      font-size: 42px; font-weight: 700;
+      background: linear-gradient(to right, #1d396e, #391fcc);
+      background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 15px;
+    }
+    p { margin: 0.5em 0; }
+
+    /* Owners Section */
+    .owners-section {
+      padding: 60px 20px;
+      background: white;
+      border-radius: 15px;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .owners-grid {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      flex-wrap: nowrap;
+      margin: 0 auto;
+    }
+
+    /* Animated Border Wrapper */
+    .owners-border-wrapper {
+      position: relative;
+      z-index: 1;
+      border-radius: 12px;
+      padding: 8px; /* equal border thickness */
+    }
+    .owners-border-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      z-index: -1;
+      border-radius: 20px;
+      background: linear-gradient(
+        45deg,
+        red, orange, yellow, lime, cyan,
+        blue, indigo, violet, deeppink, gold, springgreen, red
+      );
+      background-size: 500% 500%;
+      animation: rainbow-border 2.5s linear infinite;
+    }
+    @keyframes rainbow-border {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Owner Cards */
+    .owner-card {
+      background: radial-gradient(circle at top, #1d396e, #3b71ce, #391fcc);
+      padding: 25px;
+      border-radius: 12px;
+      flex: 1;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .owner-card:hover { transform: scale(1.03); box-shadow: 0px 8px 18px rgba(0,0,0,0.2); }
+    .owner-card img {
+      width: 100px; height: 100px;
+      border-radius: 50%; object-fit: cover;
+      margin-bottom: 15px; border: 3px solid #fff;
+    }
+    .owner-card h3 {
+      font-size: 22px; font-weight: 600;
+      margin-top: 10px; margin-bottom: 5px;
+      text-align: center;
+    }
+    .owner-card p {
+      font-size: 15px; color: #f0f0f0;
+      text-align: center;
+    }
+
+    .social-icons { margin-top: auto; text-align: center; }
+    .social-icons a {
+      margin: 0 5px; color: white; font-size: 18px;
+      transition: color 0.3s;
+    }
+    .social-icons a:hover { color: #ffd700; }
+
+    /* Footer */
+    footer {
+      background: #333; color: white;
+      text-align: center; padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .owners-grid { flex-wrap: wrap; }
+      .owner-card { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+   <!-- Navigation Bar -->
+  <nav>
+    <div class="nav-left">
+       <div class="dropdown">
+        <button class="dropbtn">Events</button>
+        <div class="dropdown-content">
+          <a href="tech.html">Tech Conference</a>
+          <a href="marriage.html">Marriage Ceremony</a>
+          <a href="concert.html">Music Concert</a>
+          <a href="festival.html">Festival Celebration</a>
+          <a href="sports.html">Sports Event</a>
+          <a href="corporate.html">Corporate Meetup</a>
+        </div>
+       </div>
+    </div>
+    <div class="nav-center">
+      <a href="MAIN PAGE.html">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php" target="_blank">Participation</a>
+      <a href="#">Our Owners</a>
+      <a href="http://localhost/PHP%20SLA/Job.php" target="_blank">Apply for Job</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-button" id="CHANGE" href="http://localhost/PHP%20SLA/Signuppage.php"><b>SignIn</b></a>
+      <a class="nav-button" id="CHANGE" href="http://localhost/PHP%20SLA/Accountpage.php"><b>LogIn</b></a>
+    </div>
+  </nav>
+
+  <!-- Owners Section -->
+  <section class="owners-section">
+    <div class="container">
+      <h2>Meet Our Founders & Owners</h2>
+      <p>
+        At <strong>Event Hub</strong>, we are led by a passionate team of professionals
+        dedicated to creating unforgettable event experiences.
+      </p>
+
+      <!-- Owners Grid -->
+      <div class="owners-grid">
+        <!-- Owner 1 -->
+        <a href="https://www.instagram.com/sshubhamj_08?igsh=aHFqbWljOWk3eG0z" target="_blank" style="color:white;text-decoration: none;">
+          <div class="owners-border-wrapper">
+            <div class="owner-card">
+              <img src="Shubham3.png" alt="Shubham Joshi" />
+              <h3>Shubham Joshi</h3>
+              <p>Founder, CEO & Technical Director</p>
+              <p>
+                Shubham leads Event Hub with a clear vision for growth and excellence, 
+                driving innovation and delivering unique event experiences through strong 
+                technical expertise and leadership.
+              </p>
+              <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </a>
+        
+        <!-- Owner 2 -->
+        <a href="https://www.instagram.com/_riya.patel62?igsh=ZDE2dmtiYjdvMTl5" target="_blank" style="color:white;text-decoration: none;">
+          <div class="owners-border-wrapper">
+            <div class="owner-card">
+              <img src="Riya.png" alt="Riya Patel" />
+              <h3>Riya Patel</h3>
+              <p>Co-Founder & Managing Director</p>
+              <p>
+                Riya ensures the financial strength of Event Hub by managing resources 
+                strategically and supporting growth through smart planning and accountability.
+              </p>
+              <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Owner 3 -->
+        <a href="https://www.instagram.com/tirthashahhh?igsh=NHluczFkaTdocGlv" target="_blank" style="color:white;text-decoration: none;">
+          <div class="owners-border-wrapper">
+            <div class="owner-card">
+              <img src="Tirtha.png" alt="Tirtha Shah" />
+              <h3>Tirtha Shah</h3>
+              <p>Co-Founder & Finance Director</p>
+              <p>
+                Tirtha oversees operations and team coordination at Event Hub, 
+                building strong client relationships and ensuring every event runs smoothly.
+              </p>
+              <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Event Hub | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

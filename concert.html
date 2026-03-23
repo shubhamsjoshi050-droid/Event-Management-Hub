@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Concert</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background: linear-gradient(to right, #ff00ff, #00ffff);;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            font-size: 24px;
+        }
+        .hero {
+            background: linear-gradient(45deg, #ff5733, #ffbd33);
+            color: white;
+            padding: 50px 20px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .button:hover {
+            background: #051fa4;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0789ec;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #1a09b6;
+        }
+        .details, .artists, #tickets,.section {
+            padding: 30px;
+            background: white;
+            margin: 20px auto;
+            width: 80%;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+        .event {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #eee;
+            border-radius: 10px;
+            
+        }
+        #left{text-align:left;}
+        footer {
+            background: #222;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        #special1{
+            background: linear-gradient(90deg, 
+        #00ccff,  /* Sky Blue */
+        #0099ff,  /* Ocean Blue */
+        #0066ff,  /* Vibrant Blue */
+        #0044cc,  /* Deep Blue */
+        #002299   /* Dark Navy */);
+       background-clip: text;
+        -webkit-text-fill-color: transparent;
+         font-size: 32px;
+         font-weight: bold;
+         display: inline-block;
+         text-transform: uppercase;
+         }
+         #special2 {
+    background: linear-gradient(90deg, 
+        #d9a7ff,  /* Soft Lavender */
+        #b266ff,  /* Light Violet */
+        #8000ff,  /* Bold Purple */
+        #5a00cc,  /* Royal Purple */
+        #3d007a   /* Deep Plum */);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 32px;
+    font-weight: bold;
+    display: inline-block;
+    text-transform: uppercase;
+}
+#special3 {
+    background: linear-gradient(90deg, 
+        #00ff99,  /* Neon Green */
+        #00cc99,  /* Aqua Green */
+        #009980,  /* Deep Teal */
+        #006666,  /* Rich Emerald */
+        #003333   /* Dark Jade */);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 32px;
+    font-weight: bold;
+    display: inline-block;
+    text-transform: uppercase;
+}
+.button {
+  border-radius: 4px;
+  color: white;
+  background-color: #0435e9;
+  text-align: center;
+  padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 25px;
+    cursor: pointer;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00AB';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-left: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+
+}
+
+ </style>
+</head>
+<body>
+    <header>
+        <h1>Live Music Concerts 2025</h1>
+        <p>Experience the best live music in different cities</p>
+    </header>
+    
+    <section class="hero">
+        <h2>Join Us for Unforgettable Nights</h2>
+        <p>Get your tickets now and enjoy spectacular performances in multiple locations.</p>
+        <a href="#singer" class="btn" align="center">Melody Magician</a> <a href="#band" class="btn" align="center">Symphony Squad</a>
+    </section>
+    
+    <section class="details" id="singer">
+        <h2>🎶Concerts with Melody Magician🎶</h2>
+        <h3>A powerhouse performance that will leave the crowd in awe! 🔥🎸</h3>
+       <a style="color:black;text-decoration:none;" href="https://www.viagogo.com/in/Theater-Tickets/Classical-Music-and-Opera/Arijit-Singh-Tickets" target="_blank"> 
+        <div class="event">
+            <p style="color:rgb(2, 20, 123)" align="Right"><strong>(#1 Best)</strong></p>
+            <img src="arijitpic.PNG" width="15%" height="15%" align="Right"/>
+            <h2 id="special1" align="center">Arijit Singh</h2>
+            <h3 id="left">Mumbai - Royal Opera House</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure"id="left">
+                    <li>AGAR TUM SAATH HO (Tamasha)</li>
+                    <li>DILLIWAALI GIRLFRIEND (YJHD)</li>
+                    <li>APNA BANA LE (Bhediya)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> April 20, 2025</p>
+            <p id="left"><strong>Time:</strong> 7:00 PM - 12:00 AM</p>
+            <p id="left"><strong>Address: </strong>Mathew Rd, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India</p>
+        </div></a>
+        <a style="color:black;text-decoration:none;" href="https://allevents.in/performer/iqlipse-nova" target="_blank">
+        <div class="event">
+            <h2 id="special2" align="center">Iqlipse Nova</h2>
+            <img src="iqlipsenovapic.PNG" width="15%" height="15%" align="Right"/>
+            <h3 id="left">Mumbai - JVPD Ground</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure"id="left">
+                    <li>KHWAB (Album)</li>
+                    <li>SAVERA (Album)</li>
+                    <li>MERA SAFAR (Album)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> April 25, 2025</p>
+            <p id="left"><strong>Time:</strong> 7:30 PM - 1:00 PM</p>
+            <p id="left"><strong>Address: </strong>JVPD Ground, 30, Devle Rd, Juhu, Mumbai, Maharashtra 400049, India</p>
+        </div></a>
+        <a style="color:black;text-decoration:none;" href="https://www.shazam.com/artist/vaibhav-bundhoo/1201944468" target="_blank">
+        <div class="event">
+            <img src="vaibhavbhundoopic.PNG" width="15%" height="15%" align="Right"/>
+            <h2 id="special3" >Vaibhav Bundhoo</h2>
+            <h3 id="left">Mumbai - Shanmukhananda Auditorium</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure" id="left">
+                    <li>THEY RAN AWAY (Immature)</li>
+                    <li>PERFECT ENDING (Immature)</li>
+                    <li>MILTE RAHO (Immature)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> April 15, 2025</p>
+            <p id="left"><strong>Time:</strong> 8:00 PM - 11:00 PM</p>
+            <p id="left"><strong>Address: </strong>Shanmukhananda Hall, 292, Com., Harbanslal Marg, Sion East, Sion, Mumbai, Maharashtra 400022, India</p>
+            </div>
+        </a>
+    </section>
+    <section class="details" id="band">
+        <h2>🎶Concerts with Symphony Squad🎶</h2>
+        <h3>A sensational symphony of voices and instruments that will set the stage on fire! 🔥🥁</h3>
+        <a href="https://www.onedirectionmusic.com/gb/home"style="color:black;text-decoration:none;" target="_blank">
+            <div class="event">
+            <p style="color:rgb(2, 20, 123)" align="Right"><strong>(#1 Best)</strong></p>
+            <h2 id="special1" align="center">ONE direction</h2>
+            <h3 id="left">Mumbai - Royal Opera House</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure"id="left">
+                    <li>NIGHT CHANGES (Four)</li>
+                    <li>What Makes You Beautiful (Up All Night,)</li>
+                    <li>Perfect (Made in the A.M.)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> May 10, 2025</p>
+            <p id="left"><strong>Time:</strong> 8:00 PM - 1:00 AM</p>
+            <p id="left"><strong>Address: </strong>Mathew Rd, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India</p>
+        </div></a>
+        <a href="https://www.bandsintown.com/a/1484361-the-local-train"style="color:black;text-decoration:none;" target="_blank">
+        <div class="event">
+            <h2 id="special2" align="center">The Local Train</h2>
+            <h3 id="left">Mumbai - JVPD Ground</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure"id="left">
+                    <li>AAOGE TUM KABHI (Aalas Ka Ped)</li>
+                    <li>CHOO LO (Aalas Ka Ped)</li>
+                    <li>YEH ZINDAGI HAI (Aalas Ka Ped)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> May 15, 2025</p>
+            <p id="left"><strong>Time:</strong> 8:00 PM - 1:00 AM</p>
+            <p id="left"><strong>Address: </strong>JVPD Ground, 30, Devle Rd, Juhu, Mumbai, Maharashtra 400049, India</p>
+        </div></a>
+        <a href="https://loststories.in/"style="color:black;text-decoration:none;" target="_blank">
+        <div class="event">
+            <h2 id="special3" >Lost Stories</h2>
+            <h3 id="left">Mumbai - Shanmukhananda Auditorium</h3>
+            <p id="left"><b>Best of Artist:</b>
+                <ul type="sqaure" id="left">
+                    <li>LEJA (Album)</li>
+                    <li>HUM TUM (Album)</li>
+                    <li>DORI (Album)</li>
+                </ul>
+            </p>
+            <p id="left"><strong>Date:</strong> May 20, 2025</p>
+            <p id="left"><strong>Time:</strong> 8:00 PM - 11:00 PM</p>
+            <p id="left"><strong>Address: </strong>Shanmukhananda Hall, 292, Com., Harbanslal Marg, Sion East, Sion, Mumbai, Maharashtra 400022, India</p>
+        </div></a>
+    </section>
+    
+    <div id="tickets">
+        <h2>Get Your Tickets</h2>
+        <p>Limited seats available!</p>
+        <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php" class="button">Buy Tickets</a>
+    </div>
+    <a href="contactus.html" style="color:black;text-decoration: none;"><div class="section">
+        <h2>Contact Us</h2>
+        <p>Chief Executive of Concert Event Management: Shubham Joshi</p>
+        <p>Email: info@concertevents.com</p>
+    </div></a>
+    <div class="section">
+      <a href="MAIN PAGE.html"><button class="button" type="submit"><span> Return</span></button></a>
+    </div>
+  
+    <footer>
+        <p>&copy; 2025 Music Concerts. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Event Hub</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    nav {
+      background: #333;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .nav-left,.nav-center,.nav-right {
+      display: flex;
+      align-items: center;
+    }
+    .nav-left {
+      flex: 1;
+      justify-content: flex-start;
+    }
+    .nav-center {
+      flex: 2;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .nav-right {
+      flex: 1;
+      justify-content: flex-end;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropbtn {
+      background-color: #333;
+      color: white;
+      padding: 10px 15px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #444;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+    }
+    .dropdown-content a {
+      color: white;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      text-align: left;
+    }
+    .dropdown-content a:hover {
+      background-color: #555;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .dropdown:hover .dropbtn {
+      background-color: #555;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px 15px;
+      font-size: 18px;
+      transition: 0.3s;
+      text-align: center;
+    }
+    nav a:hover {
+      color: #e5f107;
+    }
+    .nav-button {
+      background-color: #1cafee;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-section {
+      background: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: #333;
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .contact-info {
+      background: #eef2ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .contact-info p {
+      font-size: 17px;
+      margin: 10px 0;
+    }
+
+    .contact-info i {
+      color: #6e8efb;
+      margin-right: 10px;
+    }
+
+    .contact-form {
+      background: #eef2ff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 30px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #6e8efb;
+      outline: none;
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+      display: none;
+      text-align: left;
+    }
+
+    .contact-form button {
+      background: #6e8efb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #5a67d8;
+    }
+
+    .map-container {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    .button {
+      border-radius: 6px;
+      color: white;
+      background-color: #0435e9;
+      text-align: center;
+      padding: 12px;
+      width: 100%;
+      font-size: 20px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      margin-top: 25px;
+    }
+
+    .button:hover {
+      background-color: #002db3;
+      box-shadow: 0 0 12px rgba(4, 53, 233, 0.5);
+    }
+
+    .button span {
+      display: inline-block;
+      transition: 0.5s;
+    }
+
+    .button span:after {
+      content: '\00AB';
+      position: absolute;
+      opacity: 0;
+      left: -20px;
+      transition: 0.5s;
+    }
+
+    .button:hover span {
+      padding-left: 25px;
+    }
+
+    .button:hover span:after {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+   <!-- Navigation Bar -->
+  <nav><div class="nav-left">
+       <div class="dropdown">
+        <button class="dropbtn">Events</button>
+        <div class="dropdown-content">
+          <a href="tech.html">Tech Conference</a>
+          <a href="marriage.html">Marriage Ceremony</a>
+          <a href="concert.html">Music Concert</a>
+          <a href="festival.html">Festival Celebration</a>
+          <a href="sports.html">Sports Event</a>
+          <a href="corporate.html">Corporate Meetup</a>
+        </div></div>
+    </div>
+    <div class="nav-center">
+      <a href="MAIN PAGE.html">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="http://localhost/PHP%20SLA/PARTICIPATIONFORM.php" target="_blank">Participation</a>
+      <a href="ourowner.html">Our Owners</a>
+      <a href="http://localhost/PHP%20SLA/Job.php" target="_blank">Apply for Job</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-button" id="CHANGE" href="http://localhost/PHP%20SLA/Signuppage.php"><b>SignIn</b></a>
+      <a class="nav-button" id="CHANGE" href="http://localhost/PHP%20SLA/Accountpage.php"><b>LogIn</b></a>
+    </div>
+  </nav>
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you! Whether you have a question, feedback, or need help with an event, reach out to us.</p>
+
+      <div class="contact-info">
+        <p><i>📍</i> <strong>Address:</strong> Lab 1, 5<sup>th</sup> Floor, SVKM's Shri Bhagubhai Mafatlal Polytechnic and College of Engineering, Mumbai, Maharashtra 400056</p>
+        <p><i>📞</i> <strong>Phone:</strong> +91 8080030111, +91 9326639044, +91 88504 79380</p>
+        <p><i>✉️</i> <strong>Email:</strong> TIRTHA.SHAH008@svkmmumbai.onmicrosoft.com, SHUBHAM.JOSHI021@svkmmumbai.onmicrosoft.com, RIYA.PATEL022@svkmmumbai.onmicrosoft.com</p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="return validateForm()">
+          <input type="text" id="name" placeholder="Your Name">
+          <span id="nameError" class="error"></span>
+
+          <input type="email" id="email" placeholder="Your Email">
+          <span id="emailError" class="error"></span>
+
+          <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+          <span id="messageError" class="error"></span>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <!-- Google Map -->
+      <div class="map-container">
+        <h3>Find Us Here</h3>
+        <iframe 
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="map.html">
+        </iframe>
+      </div>
+
+      <!-- Return Button -->
+      <a href="MAIN PAGE.html"><button class="button" type="button"><span>Return</span></button></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Event Hub | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function validateForm() {
+      let name = document.getElementById("name").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let message = document.getElementById("message").value.trim();
+
+      let nameError = document.getElementById("nameError");
+      let emailError = document.getElementById("emailError");
+      let messageError = document.getElementById("messageError");
+
+      let valid = true;
+
+      // Reset errors
+      nameError.innerText = "";
+      emailError.innerText = "";
+      messageError.innerText = "";
+      nameError.style.display = "none";
+      emailError.style.display = "none";
+      messageError.style.display = "none";
+
+      // Name validation
+      let namePattern = /^[A-Za-z\s]{3,}$/;
+      if (!name.match(namePattern)) {
+        nameError.innerText = "Name must be at least 3 characters and only letters.";
+        nameError.style.display = "block";
+        valid = false;
+      }
+
+      // Email validation
+      let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (!email.match(emailPattern)) {
+        emailError.innerText = "Enter a valid email address.";
+        emailError.style.display = "block";
+        valid = false;
+      }
+
+      // Message validation
+      if (message.length < 10) {
+        messageError.innerText = "Message must be at least 10 characters.";
+        messageError.style.display = "block";
+        valid = false;
+      }
+
+      if (valid) {
+        alert("Thank you! Your message has been submitted.");
+      }
+
+      return valid;
+    }
+  </script>
+
+</body>
+</html>

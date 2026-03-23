@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Screen Google Map</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        #map {
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="map"></div>
+
+    <script>
+        function initMap() {
+            var location = { lat: 19.107623643933724, lng: 72.83777991106244 };
+
+            var map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 19, // Increased zoom for a closer view
+                center: location,
+                mapTypeId: "satellite" // You can change this to 'roadmap' for a normal view
+            });
+
+            var marker = new google.maps.Marker({
+                position: location,
+                map: map,
+                title: "Your Location"
+            });
+        }
+    </script>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCbvBeq5BTAVIgHQ62VhSPC1QmnL9w_YSA&callback=initMap" async defer></script>
+
+</body>
+</html>

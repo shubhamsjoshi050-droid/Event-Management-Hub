@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participation Form</title>
+    <link rel="stylesheet" href="formfillingcss.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <form action="#success">
+            <h2>&#127757; Participation in Events &#127757;</h2>
+
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <label for="tel">Contact Number</label>
+                <input type="text" id="cn" name="cn" placeholder="Enter your contact number" required>
+            </div>
+            <div class="input-group">
+                <label for="event" >Choose the Event:</label>
+                <select id="event" name="event" required >
+                     <option >Tech Conference</option>
+                     <option >Marriage Ceremony</option>
+                     <option >Music Concert</option>
+                     <option >Festival Celebration</option>
+                     <option >Sports Event</option>
+                     <option >Corporate Meetup</option>
+                </select>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Floating success message -->
+    <div id="success" class="success-popup">
+        <p style="color:black;">🎉 Form Submitted Successfully!<br>
+            We will get back to you shortly!🎉
+        </p>
+        <a href="#" class="close-btn">Close</a>
+    </div>
+
+</body>
+</html>
